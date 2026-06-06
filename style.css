@@ -1,0 +1,127 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #161616;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 350px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #070707;
+  border-radius: 5px;
+}
+#clearAllBtn {
+  background: #dc3545;
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#clearAllBtn:hover {
+  background: #b52a37;
+}
+
+
+#addBtn {
+  background: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  margin-left: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background: #1a5edb;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+button.edit, button.delete {
+  margin-left: 5px;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.edit {
+  background: #ffc107;
+  color: #fff;
+}
+
+button.delete {
+  background: #dc3545;
+  color: #fff;
+}
+
+.stats {
+  margin-top: 15px;
+  text-align: center;
+}
+.container {
+  background: #faf9ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  height: 80vh; /* ارتفاع ثابت نسبي */
+}
+
+.input-area {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+#taskList {
+  flex: 1; /* ياخد المساحة المتبقية */
+  overflow-y: auto; /* يخلي القائمة قابلة للتمرير */
+  max-height: 100%; /* يلتزم بارتفاع الكونتينر */
+  padding-right: 5px; /* مساحة صغيرة للسكرول */
+}
